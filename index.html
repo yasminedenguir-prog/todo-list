@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ma liste de tâches</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="carte">
+    <header>
+      <h1>Ma liste de tâches</h1>
+      <p id="compteur" aria-live="polite"></p>
+    </header>
+
+    <!-- Un formulaire permet d'ajouter avec la touche Entrée -->
+    <form id="formulaire" class="ajout">
+      <input id="champ" type="text" placeholder="Nouvelle tâche" aria-label="Nouvelle tâche" autocomplete="off">
+      <button type="submit" class="principal">Ajouter</button>
+    </form>
+    <p id="erreur" class="erreur" role="alert"></p>
+
+    <nav class="filtres" aria-label="Filtres">
+      <button data-filtre="toutes">Toutes</button>
+      <button data-filtre="actives">Actives</button>
+      <button data-filtre="terminees">Terminées</button>
+    </nav>
+
+    <ul id="liste"></ul>
+    <p id="vide" class="vide"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
